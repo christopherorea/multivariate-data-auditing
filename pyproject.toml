@@ -1,0 +1,10 @@
+[project]
+name = "github-projects"
+version = "0.1.0"
+description = "Análisis de portafolio GitHub y casos de estudio multivariantes"
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]

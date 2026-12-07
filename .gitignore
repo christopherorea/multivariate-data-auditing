@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+**/.env
+
+# Personal/private report versions (not for public sharing)
+**/*_PRIVADO.md
+
+# Keep all raw & processed datasets local (code, methodology & reports only on GitHub)
+*.csv
+*.xlsx
+*.pdf
+casos_estudio/**/*.json
+casos_estudio/**/datos/
+casos_estudio/**/bronze/
+casos_estudio/**/silver/
